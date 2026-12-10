@@ -1,7 +1,7 @@
 # 💫 About Me:
 
-AI & ML Engineer @ Zoho Corporation
-B.Tech in Artificial Intelligence and Data Science at Sri Sairam Engineering College.
+#### AI & ML Engineer @ Zoho Corporation
+#### B.Tech in Artificial Intelligence and Data Science
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/praba_karan_08) 
@@ -24,5 +24,3 @@ B.Tech in Artificial Intelligence and Data Science at Sri Sairam Engineering Col
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Prabakaran-Gs&icon=3&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
